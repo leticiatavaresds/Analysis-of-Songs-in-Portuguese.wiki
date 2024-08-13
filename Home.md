@@ -1,3 +1,5 @@
+## Configuração
+
 Este projeto foi desenvolvido integralmente em um único computador, utilizando a versão 3.9.19 do Python e a versão 2.91.1 do Visual Studio Code. As implementações e experimentos foram realizados em um ambiente controlado, com as seguintes especificações do computador:
 
 * Sistema: Dell G15 5520
